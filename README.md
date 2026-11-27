@@ -1,4 +1,11 @@
 # FOCO — Focus Companion
+
+> **English summary.** FOCO is a focus-companion mobile app for university students and freelancers, built as the final project for Data Structures and Advanced Program Design at National Taiwan University (Spring 2026). It combines a Pomodoro-style timer, behavioral tracking, micro-reflections, and a virtual pet to create a loop of focus, reflection, reward, and return. The app is written in TypeScript with React Native (Expo), Zustand, and Supabase (PostgreSQL with row-level security and Deno edge functions), with CI through GitHub Actions.
+>
+> The report analyzes data-structure choices for two features. For distraction statistics, it compares a flat array (O(n) queries), a precomputed hash map (O(1) updates and effectively O(1) top-k queries for a fixed set of six categories, the implemented choice), and a min-heap for a variable top-K setting. For classifying users' working styles from session behavior, it compares a rule-based tree with a weighted score vector over a deque-based sliding window of the last seven sessions, which made classifications more stable across sessions. A small user study (n = 8) tested whether the interface reduced distraction and whether behavioral features separated working styles.
+>
+> *Author: Liang-Chieh (Nia) Lee. The full report below is in Traditional Chinese.*
+
 資料結構 · 期末專題 · 李亮節 · b11106001
 
 ---
